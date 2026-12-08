@@ -1,0 +1,4 @@
+# Posting queue (one line per post: file | title | caption). Posted lines move to posted.md.
+wd_tiktok_skit_zerog.mp4 | When the Zero-G crate isn't strapped down 🚀 #shorts | POV: you forgot to strap down the Zero-G crate 💀 Play Wrong Delivery on Roblox! #roblox #robloxgames #wrongdelivery #funny #shorts
+wd_tiktok_skit_party.mp4 | The Party Parcel had other plans 🎈 #shorts | Never carry the Party Parcel on a windy day 🎈 Play Wrong Delivery on Roblox! #roblox #robloxgames #wrongdelivery #funny #shorts
+wd_tiktok_skit_boing.mp4 | Carrying the Boing Box like... #shorts | Handle with care. Seriously. 📦💥 Play Wrong Delivery on Roblox! #roblox #robloxgames #wrongdelivery #funny #shorts
