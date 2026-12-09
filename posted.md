@@ -5,3 +5,7 @@ wd_tiktok_skit_party.mp4 | YT pending | IG 18355701268281964 | 2026-12-08
 wd_tiktok_skit_boing.mp4 | YT pending | IG 18114578381193052 | 2026-12-08
 wd_tiktok_skit_lineup.mp4 | YT pending | IG 18024442013977119 | 2026-12-08
 wd_in_this_town.mp4 | IG 17918651046559536 | 2026-12-09 (manual request)
+in_this_town_v07.mp4 | IG 18142516405731860 | 2026-12-09 06:39Z
+wd_tiktok_skit_nonchalant.mp4 | IG 18103743071661201 | 2026-12-09 06:39Z
+in_this_town_v10.mp4 | IG 18085475345372012 | 2026-12-09 06:39Z
+main_hookC_package_late.mp4 | IG 18136755274690289 | 2026-12-09 06:39Z
