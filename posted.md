@@ -72,3 +72,6 @@ in_this_town_v07.mp4 | IG 17968686426228038 | 2026-12-10 13:38Z
 in_this_town_v12.mp4 | IG timeout(likely posted) | 2026-12-10 13:38Z
 in_this_town_v09.mp4 | IG 18110232137648078 | 2026-12-10 14:38Z
 wd_tiktok_skit_recap.mp4 | IG 17926530300455396 | 2026-12-10 14:38Z
+main_hookA_easiest_job.mp4 | IG 17919930792514484 | 2026-12-10 15:38Z
+in_this_town_v05.mp4 | IG 18097860170193636 | 2026-12-10 15:38Z
+wd_tiktok_skit_boing.mp4 | YT aksStftMn7E | 2026-12-10 15:40Z
