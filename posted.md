@@ -70,3 +70,5 @@ main_hookD_fragile.mp4 | IG 17921266233539931 | 2026-12-10 12:37Z
 wd_in_this_town.mp4 | IG 18123987355985599 | 2026-12-10 12:37Z
 in_this_town_v07.mp4 | IG 17968686426228038 | 2026-12-10 13:38Z
 in_this_town_v12.mp4 | IG timeout(likely posted) | 2026-12-10 13:38Z
+in_this_town_v09.mp4 | IG 18110232137648078 | 2026-12-10 14:38Z
+wd_tiktok_skit_recap.mp4 | IG 17926530300455396 | 2026-12-10 14:38Z
