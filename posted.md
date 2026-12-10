@@ -79,3 +79,5 @@ wd_tiktok_skit_party.mp4 | IG 18036515489885444 | 2026-12-10 16:38Z
 in_this_town_v15.mp4 | IG 18107871815382086 | 2026-12-10 16:38Z
 in_this_town_v06.mp4 | IG timeout(likely posted) | 2026-12-10 17:38Z
 in_this_town_v03.mp4 | IG 18655295302008992 | 2026-12-10 17:38Z
+v2_nonchalant.mp4 | IG 18240665389325480 | 2026-12-10 18:38Z
+in_this_town_v04.mp4 | IG 18137976217695735 | 2026-12-10 18:38Z
