@@ -104,3 +104,5 @@ wd_wipe_lens.mp4 | IG 18131128832303648 | 2026-12-12 20:37Z
 wd_boss_nothing_weird.mp4 | IG 18141981544644744 | 2026-12-12 20:38Z
 wd_5_stages_driver.mp4 | IG 17898258954433927 | 2026-12-12 21:37Z
 wd_package_sounded_weird.mp4 | IG 18028138286928946 | 2026-12-12 21:38Z
+wd_dear_santa.mp4 | IG 17912677689329984 | 2026-12-12 22:37Z
+wd_xmas_stack.mp4 | IG timeout(likely posted) | 2026-12-12 22:38Z
