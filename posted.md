@@ -100,3 +100,5 @@ wd_boss_nothing_weird.mp4 | IG 17973711407965950 | 2026-12-12 14:45Z
 wd_package_sounded_weird.mp4 | YT Vd2Jis7FVvE | 2026-12-12 14:45Z
 wd_zero_g_slowmo.mp4 | IG 18123617204053126 | 2026-12-12 19:37Z
 wd_holiday_rush.mp4 | IG 17983122861157009 | 2026-12-12 19:38Z
+wd_wipe_lens.mp4 | IG 18131128832303648 | 2026-12-12 20:37Z
+wd_boss_nothing_weird.mp4 | IG 18141981544644744 | 2026-12-12 20:38Z
