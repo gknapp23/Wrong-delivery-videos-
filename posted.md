@@ -98,3 +98,5 @@ wd_5_stages_driver.mp4 | YT hMroJbhGKRg | 2026-12-11 08:03Z
 wd_xmas_stack.mp4 | IG 17978571123155330 | 2026-12-11 09:49Z
 wd_boss_nothing_weird.mp4 | IG 17973711407965950 | 2026-12-12 14:45Z
 wd_package_sounded_weird.mp4 | YT Vd2Jis7FVvE | 2026-12-12 14:45Z
+wd_zero_g_slowmo.mp4 | IG 18123617204053126 | 2026-12-12 19:37Z
+wd_holiday_rush.mp4 | IG 17983122861157009 | 2026-12-12 19:38Z
