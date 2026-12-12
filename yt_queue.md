@@ -1,5 +1,4 @@
 # YouTube backlog (Windsor free plan allows 1 YouTube upload/day). Post the first line at the 10 AM slot.
-wd_package_sounded_weird.mp4 | My package sounded weird this morning... 🎄 #shorts | Turn the sound on 📦 Play WRONG DELIVERY! on Roblox #roblox #christmas #wrongdelivery #shorts
 wd_dear_santa.mp4 | Dear Santa, I asked for ONE normal package 🎅 #shorts | Which one would you keep? Play WRONG DELIVERY! on Roblox #roblox #christmas #wrongdelivery #shorts
 wd_xmas_stack.mp4 | The Christmas tree topper was a mistake 🎄💀 #shorts | Play WRONG DELIVERY! on Roblox #roblox #christmas #wrongdelivery #shorts
 wd_boss_nothing_weird.mp4 | My boss: "nothing weird ever happens here" 📦 #shorts | Wait for it... Play WRONG DELIVERY! on Roblox #roblox #wrongdelivery #shorts
