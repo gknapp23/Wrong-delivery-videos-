@@ -108,3 +108,5 @@ wd_dear_santa.mp4 | IG 17912677689329984 | 2026-12-12 22:37Z
 wd_xmas_stack.mp4 | IG timeout(likely posted) | 2026-12-12 22:38Z
 wd_tiktok_skit_party.mp4 | IG 18136596370688414 | 2026-12-12 23:37Z
 wd_tiktok_skit_bump.mp4 | IG 17988783585105262 | 2026-12-12 23:38Z
+main_hookA_easiest_job.mp4 | IG 18091351100317654 | 2026-12-13 00:37Z
+wd_tiktok_skit_gogo.mp4 | IG 18102157088449012 | 2026-12-13 00:38Z
