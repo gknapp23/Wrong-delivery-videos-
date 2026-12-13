@@ -132,3 +132,5 @@ main_hookD_fragile.mp4 | IG 17996293545074664 | 2026-12-13 10:37Z
 in_this_town_v12.mp4 | IG 18121909120809384 | 2026-12-13 10:38Z
 in_this_town_v08.mp4 | IG 17879994612619920 | 2026-12-13 11:37Z
 in_this_town_v07.mp4 | IG timeout(likely posted) | 2026-12-13 11:38Z
+v6_christmas.mp4 | IG 18112134518459957 | 2026-12-13 12:37Z
+wd_zero_g_slowmo.mp4 | IG 18092361365295642 | 2026-12-13 12:38Z
