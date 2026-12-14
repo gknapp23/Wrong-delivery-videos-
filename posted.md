@@ -192,3 +192,5 @@ wd_boss_nothing_weird.mp4 | IG 18106906142391062 | 2026-12-14 17:37Z
 wd_5_stages_driver.mp4 | IG timeout(likely posted) | 2026-12-14 17:38Z
 wd_package_sounded_weird.mp4 | IG 18139153267771955 | 2026-12-14 18:37Z
 wd_dear_santa.mp4 | IG 18110654750203412 | 2026-12-14 18:37Z
+wd_xmas_stack.mp4 | IG 18126246389055115 | 2026-12-14 19:37Z
+wd_gift_basket.mp4 | IG 18020498963967202 | 2026-12-14 19:38Z
