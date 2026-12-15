@@ -218,3 +218,5 @@ v2_nonchalant.mp4 | IG timeout(likely posted) | 2026-12-15 06:37Z
 wd_tiktok_skit_lineup.mp4 | IG 18046788263840012 | 2026-12-15 06:38Z
 wd_tiktok_skit_nonchalant.mp4 | IG 18018607352996489 | 2026-12-15 07:37Z
 wd_tiktok_skit_party.mp4 | IG 18117683987623004 | 2026-12-15 07:38Z
+wd_tiktok_skit_zerog.mp4 | IG 18173933803486906 | 2026-12-15 08:37Z
+wd_tiktok_skit_bump.mp4 | IG 17930472237200371 | 2026-12-15 08:38Z
