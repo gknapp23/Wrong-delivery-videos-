@@ -280,3 +280,5 @@ in_this_town_v08.mp4 | IG timeout(likely posted) | 2026-12-16 13:38Z
 in_this_town_v14.mp4 | IG timeout(likely posted) | 2026-12-16 14:37Z
 v6_christmas.mp4 | IG 17881823712572655 | 2026-12-16 14:38Z
 wd_xmas_chaos.mp4 | YT Hq10JN91Mr4 | 2026-12-16 14:42Z
+wd_day1_day100.mp4 | IG 18419206168089802 | 2026-12-16 15:37Z
+wd_rather_deliver.mp4 | IG 18243038710319383 | 2026-12-16 15:38Z
