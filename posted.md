@@ -339,3 +339,5 @@ in_this_town_v15.mp4 | IG 18004022091106957 | 2026-12-17 18:37Z
 in_this_town_v13.mp4 | IG 18136333177692501 | 2026-12-17 18:38Z
 v2_nonchalant.mp4 | IG timeout(likely posted) | 2026-12-17 19:37Z
 wd_tiktok_skit_recap.mp4 | IG timeout(likely posted) | 2026-12-17 19:38Z
+wd_tiktok_skit_lineup.mp4 | IG 18153787390561217 | 2026-12-17 20:37Z
+wd_zero_g_slowmo.mp4 | IG 18138296764706220 | 2026-12-17 20:38Z
