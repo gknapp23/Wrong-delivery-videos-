@@ -1,5 +1,4 @@
 # YouTube backlog (Windsor free plan allows 1 YouTube upload/day). Post the first line at the 10 AM slot.
-wd_first_result.mp4 | I went to the first result for best delivery company 📦 #shorts | Honest review. Play WRONG DELIVERY! on Roblox #roblox #wrongdelivery #shorts
 wd_late_excuses.mp4 | Why I'm late for Christmas dinner 🎄📦 #shorts | Mom did not believe me. Play WRONG DELIVERY! on Roblox #roblox #christmas #wrongdelivery #shorts
 wd_day1_day100.mp4 | Day 1 vs Day 100 at Wrong Delivery 📦 #shorts | Play WRONG DELIVERY! on Roblox #roblox #wrongdelivery #shorts
 wd_rather_deliver.mp4 | Which parcel would you rather deliver? 👇 #shorts | Comment your number. Play WRONG DELIVERY! on Roblox #roblox #wrongdelivery #shorts
