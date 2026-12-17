@@ -329,3 +329,5 @@ v2_nonchalant.mp4 | IG 18183596503443105 | 2026-12-17 13:38Z
 in_this_town_v04.mp4 | IG 17998551084021627 | 2026-12-17 14:37Z
 in_this_town_v01.mp4 | IG 18145429351712201 | 2026-12-17 14:38Z
 wd_first_result.mp4 | YT J_s6wLPSvn4 | 2026-12-17 14:42Z
+wd_parcel_critic.mp4 | IG timeout(likely posted) | 2026-12-17 15:37Z
+wd_xmas_eve_shift.mp4 | IG timeout(likely posted) | 2026-12-17 15:38Z
