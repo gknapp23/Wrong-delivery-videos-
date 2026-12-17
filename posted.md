@@ -331,3 +331,5 @@ in_this_town_v01.mp4 | IG 18145429351712201 | 2026-12-17 14:38Z
 wd_first_result.mp4 | YT J_s6wLPSvn4 | 2026-12-17 14:42Z
 wd_parcel_critic.mp4 | IG timeout(likely posted) | 2026-12-17 15:37Z
 wd_xmas_eve_shift.mp4 | IG timeout(likely posted) | 2026-12-17 15:38Z
+v5_which_parcel.mp4 | IG 17986508223137827 | 2026-12-17 16:37Z
+v3_in_this_town.mp4 | IG 18055090349609187 | 2026-12-17 16:37Z
