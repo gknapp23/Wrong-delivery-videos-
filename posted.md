@@ -326,3 +326,5 @@ wd_day1_day100.mp4 | IG 18169368151498598 | 2026-12-17 12:37Z
 wd_rather_deliver.mp4 | IG timeout(likely posted) | 2026-12-17 12:38Z
 in_this_town_v03.mp4 | IG 18034986818919953 | 2026-12-17 13:37Z
 v2_nonchalant.mp4 | IG 18183596503443105 | 2026-12-17 13:38Z
+in_this_town_v04.mp4 | IG 17998551084021627 | 2026-12-17 14:37Z
+in_this_town_v01.mp4 | IG 18145429351712201 | 2026-12-17 14:38Z
