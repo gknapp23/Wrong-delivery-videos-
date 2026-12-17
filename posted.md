@@ -302,3 +302,5 @@ v5_which_parcel.mp4 | IG 17920966452554013 | 2026-12-17 00:37Z
 wd_tiktok_skit_stare.mp4 | IG timeout(likely posted) | 2026-12-17 00:38Z
 in_this_town_v14.mp4 | IG 18348094519257997 | 2026-12-17 01:37Z
 v3_in_this_town.mp4 | IG 18354322819248129 | 2026-12-17 01:38Z
+wd_tiktok_skit_nonchalant.mp4 | IG 17894141472468293 | 2026-12-17 02:37Z
+in_this_town_v13.mp4 | IG 18139513204825044 | 2026-12-17 02:38Z
