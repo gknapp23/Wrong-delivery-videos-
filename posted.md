@@ -386,3 +386,5 @@ wd_wipe_lens.mp4 | IG timeout(likely posted) | 2026-12-18 17:37Z
 wd_boss_nothing_weird.mp4 | IG 18082566281422718 | 2026-12-18 17:38Z
 wd_5_stages_driver.mp4 | IG 18125783689948068 | 2026-12-18 18:37Z
 wd_gift_basket.mp4 | IG 18120939548608153 | 2026-12-18 18:38Z
+wd_locked_in.mp4 | IG 18432847774155519 | 2026-12-18 19:37Z
+wd_package_sounded_weird.mp4 | IG 18100997027678861 | 2026-12-18 19:38Z
