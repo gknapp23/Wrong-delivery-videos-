@@ -373,3 +373,5 @@ wd_in_this_town.mp4 | IG 18136601158901906 | 2026-12-18 11:37Z
 main_hookD_fragile.mp4 | IG timeout(likely posted) | 2026-12-18 11:38Z
 wd_parcel_critic.mp4 | IG 18086473253354342 | 2026-12-18 12:37Z
 wd_xmas_eve_shift.mp4 | IG 17961750231335091 | 2026-12-18 12:38Z
+in_this_town_v12.mp4 | IG 18174314653478311 | 2026-12-18 13:36Z
+in_this_town_v08.mp4 | IG 18106428413402139 | 2026-12-18 13:37Z
