@@ -1,5 +1,7 @@
 # YouTube backlog (Windsor free plan allows 1 YouTube upload/day). Post the first line at the 10 AM slot.
 wd_xmas_eve_shift.mp4 | Christmas Eve shift at Wrong Delivery 🎄📦 #shorts | 6 PM vs 11:59 PM. Play WRONG DELIVERY! on Roblox #roblox #christmas #wrongdelivery #shorts
+wd_red_flags.mp4 | Red flags at my new delivery job 🚩📦 #shorts | Play WRONG DELIVERY! on Roblox #roblox #wrongdelivery #shorts
+wd_expect_reality.mp4 | Delivery job: expectation vs reality 📦 #shorts | Search WRONG DELIVERY! on Roblox #roblox #wrongdelivery #shorts
 wd_parcel_critic.mp4 | Rating my deliveries like a food critic 📦 #shorts | Search WRONG DELIVERY! on Roblox #roblox #wrongdelivery #shorts
 wd_day1_day100.mp4 | Day 1 vs Day 100 at Wrong Delivery 📦 #shorts | Play WRONG DELIVERY! on Roblox #roblox #wrongdelivery #shorts
 wd_rather_deliver.mp4 | Which parcel would you rather deliver? 👇 #shorts | Comment your number. Play WRONG DELIVERY! on Roblox #roblox #wrongdelivery #shorts
