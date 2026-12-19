@@ -396,3 +396,5 @@ wd_tiktok_skit_gogo.mp4 | IG timeout(likely posted) | 2026-12-18 22:38Z
 wd_tiktok_skit_recap.mp4 | IG 17962696878326674 | 2026-12-18 22:38Z
 wd_tiktok_skit_boing.mp4 | IG 17892763383625723 | 2026-12-18 23:37Z
 wd_tiktok_skit_party.mp4 | IG 17939638401141764 | 2026-12-18 23:38Z
+wd_tiktok_skit_stare.mp4 | IG 18123755866961310 | 2026-12-19 00:37Z
+in_this_town_v01.mp4 | IG 18122595007815534 | 2026-12-19 00:38Z
